@@ -6,7 +6,7 @@ Seu companion de voo para o Microsoft Flight Simulator 2024: encontra voos, most
 
 ## Baixar
 
-A versão atual é a [0.28 Alpha](https://github.com/BrTKaio/Avyra-Releases/releases/tag/v0.28.0). Baixe o `AVYRA-Setup.exe` em [Releases](https://github.com/BrTKaio/Avyra-Releases/releases).
+A versão atual é a [0.29 Alpha](https://github.com/BrTKaio/Avyra-Releases/releases/tag/v0.29.0). Baixe o `AVYRA-Setup.exe` em [Releases](https://github.com/BrTKaio/Avyra-Releases/releases).
 
 Depois de instalado, o AVYRA procura, baixa e instala as próximas versões sozinho, sempre com a sua confirmação. Também volta à versão anterior.
 
